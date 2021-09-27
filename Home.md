@@ -7,7 +7,7 @@ This Wiki tries to give a brief overview over functionalities, hardware and soft
 The RP2040-Decoder is a DIY DCC Decoder for locomotives which aims to be cost effective. It is based around a RP2040 microcontroller. The Software is written in C.
 
 Further details on what DCC is can be found here:
-* https://www.nmra.org/dcc-working-group (English)
+* [nmra.org (English)](https://www.nmra.org/dcc-working-group)
 * [railcommunity.org (German)](https://railcommunity.org/index.php?option=com_content&view=article&id=49&Itemid=61&eprivacy=1)
 
 
