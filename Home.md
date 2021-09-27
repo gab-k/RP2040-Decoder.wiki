@@ -8,6 +8,7 @@ The RP2040-Decoder is a DIY DCC Decoder for locomotives which aims to be cost ef
 
 Further details on what DCC is can be found here:
 * https://www.nmra.org/dcc-working-group (English)
-* https://railcommunity.org/index.php?option=com_content&view=article&id=49&Itemid=61&eprivacy=1 (German)
+* [railcommunity.org (German)](https://railcommunity.org/index.php?option=com_content&view=article&id=49&Itemid=61&eprivacy=1)
+
 
 Even if in some places the standards specified by the NMRA may not be strictly adhered to. As a rule, however, attempts were always made to adhere to them. This means that the decoder should be compatible with all central units. 
