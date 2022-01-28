@@ -7,7 +7,7 @@ It is still work in progress.
 ## Table of Contents  
 - [Getting started](https://github.com/1nct/RP2040-Decoder/wiki/Getting-started)
 - [Hardware description](https://github.com/1nct/RP2040-Decoder/wiki/Hardware-description)
-- [Software description](https://github.com/1nct/RP2040-Decoder/wiki/Hardware-description)
+- [Software description](https://github.com/1nct/RP2040-Decoder/wiki/Software-description)
 
 
 ### What is DCC?
