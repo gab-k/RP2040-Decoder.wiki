@@ -71,3 +71,22 @@ The Microcontroller needs a crystal oscillator to function properly. Flash memor
 Complete Schematic
 --------------------------
 ![Auxillary Output](https://github.com/1nct/RP2040-Decoder/blob/main/docs/svg/RP2040-Decoder-Rev_0_2.svg)
+
+BOM & Alternative Parts
+--------------------------
+
+| Ref | Quantity | Value | Component Type | Component Name | Footprint |
+| ----------------------------------------------------- | -------------- | ------- | -------- | ---- |---- |
+| C1, C2, C5, C6, C14 | 5 | 10u | Ceramic Capacitor | / | 0603_1608Metric |
+| C3, C4, C7, C8, C9, C10, C11, C12, C13, C15 | 10 | 100n | Ceramic Capacitor | / | 0603_1608Metric |
+| C16, C17 | 2 | 33p | Ceramic Capacitor | / | 0603_1608Metric |
+| D1 | 1 | V<sub>RMS</sub> = 40V , I<sub>F</sub> = 2A | Bridge Rectifier | KMB24F | MBS (TO-269AA) |
+| Q1, Q2, Q3, Q4, Q5 | 5 | V<sub>DS</sub> = 60V , I<sub>D</sub> = 0.4A  | N-Channel MOSFET |T2N7002BK | SOT-23 |
+| R1, R2, R5, R6 | 4 | 6k8 | Resistor | / | 0603_1608Metric |
+| R3 | 1 | 200 | Resistor | / | 0603_1608Metric |
+| R7, R8, R9 | 3 | 1k | Resistor | / | 0603_1608Metric |
+| U1 | 1 | V<sub>OUT</sub> = 3.3V | Low Dropout Voltage Regulator | PJ75AL33SA | SOT-23 |
+| U2 | 1 | I = 2.8A | H-Bridge driver | BDR6133 | SOIC-8 |
+| U3 | 1 | 64Mb | Serial Flash Memory | W25Q64JVSSIQ | SOIC-8 |
+| U4 | 1 | / | Raspberry Pi RP2040 Microcontroller | RP2040 | QFN-56-1EP_7x7mm_P0.4mm |
+| Y1 | 1 | f = 12MHz | Crystal Oscillator | X322512MSB4SI | Crystal_SMD_3225-4Pin_3.2x2.5mm |
