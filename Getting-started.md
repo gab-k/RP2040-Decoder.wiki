@@ -10,6 +10,6 @@ You can of course your preferred PCB manufacturer, the PCB is designed to be com
 In order to export the production files you need KiCad 6 which is open source. Everything you need is included in the /KiCad directory and can be exported using KiCad.
 
 ## 3. Debugging and programming Flash
-To get the software up and running we need to interface the RP2040 using Serial Wire Debug. A thorough guide on how to do this with another RP2040 board (Raspberry pi pico / picoprobe) is available here: [Getting started - Pico](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf)
+To get the software up and running we need to interface the RP2040 using Serial Wire Debug. A detailed guide on how to do this using another RP2040 board (Raspberry pi pico / picoprobe) is available here: [Getting started - Pico](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pdf)
 
 Chapter 5 and Appendix A are the most relevant but you might also refer to chapter 9 if you are using Windows or macOS.
