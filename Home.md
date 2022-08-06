@@ -5,6 +5,7 @@ It is still work in progress.
 
 
 ## Table of Contents  
+- [CV List](https://github.com/gab-k/RP2040-Decoder/wiki/Configuration-Variables-(CV)-List)
 - [Getting started](https://github.com/1nct/RP2040-Decoder/wiki/Getting-started)
 - [Hardware description](https://github.com/1nct/RP2040-Decoder/wiki/Hardware-description)
 - [Software description](https://github.com/1nct/RP2040-Decoder/wiki/Software-description)
