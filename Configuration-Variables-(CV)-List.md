@@ -38,6 +38,7 @@ Mid motor voltage/speed - V_max = CV_6 * 16
 #### CV_7 - Version No. (Read-Only)
 Rev 0.3 = 1
 
+Writing a value of 7 triggers am ADC offset adjustment.
 
 #### CV_8 - Manufacturer (Read-Only)
 Default = "13" = Public Domain & Do-It-Yourself Decoders
