@@ -35,6 +35,7 @@ To build the software and run it on the Controller we need to interface the RP20
 * cmake -G "NMake Makefiles" ..
 * nmake
 * openocd -f interface/picoprobe.cfg -f target/rp2040.cfg -c "program RP2040-decoder.elf verify reset exit"
+(or on newer sdks use this command: openocd -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c "adapter speed 5000" -c"program rp2040-decoder.elf verify reset exit"
 
 ### Other OS
 
