@@ -50,3 +50,8 @@ The illustration above shows an example wiring configuration, you can connect up
 
 Another important note is that when the decoder is put into operation for the first time, it automatically performs a motor calibration, which is required for feedforward control. The calibration takes about one to two minutes.
  
+## 5. If it's not working as expected
+
+- check the power supply of the decoder (from rails and the +3.3V)
+- if the motor acts strange desolder the wires to the motor and try the motor with a analog power supply 0..+-16V to check if the motor is working or not (desolder the wires because the decoder doesn't like electricity on these pins!)
+- try to reset the decoder by writing 8 to CV8 (beware, this will reset the complete CV memory!)
