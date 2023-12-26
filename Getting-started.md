@@ -9,6 +9,7 @@ You can of course choose any preferred PCB manufacturer, the PCB is designed to 
 
 ## 2. Production files?
 In order to generate export the production files (Gerber/BOM/Pick and Place) you need [KiCad](https://www.kicad.org/download/) 6 which is open source.
+[How to do this?](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
 
 ## 3. Building and flashing
 
