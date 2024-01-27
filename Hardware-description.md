@@ -87,7 +87,7 @@ BOM & Alternative Parts
 | R1, R2, R5, R6 | 4 | 6k8 | Resistor | / | 0603_1608Metric |
 | R3 | 1 | 200 | Resistor | / | 0603_1608Metric |
 | R7, R8, R9 | 3 | 1k | Resistor | / | 0603_1608Metric |
-| U1 | 1 | V<sub>OUT</sub> = 3.3V | Low Dropout Voltage Regulator | PJ75AL33SA | SOT-23 |
+| U1 | 1 | V<sub>OUT</sub> = 3.3V | Low Dropout Voltage Regulator | HT7533S | SOT-23 |
 | U2 | 1 | I = 2.8A | H-Bridge driver | BDR6133 | SOIC-8 |
 | U3 | 1 | 64Mb | Serial Flash Memory | W25Q64JVSSIQ | SOIC-8 |
 | U4 | 1 | / | Raspberry Pi RP2040 Microcontroller | RP2040 | QFN-56-1EP_7x7mm_P0.4mm |
@@ -100,3 +100,7 @@ Alternatives for BDR6133:
 [PT5126A-S-TP](https://lcsc.com/product-detail/Motor-Driver-ICs_PTC-Princeton-Tech-PT5126A-S-TP_C162093.html)
 
 [PT2476](https://lcsc.com/product-detail/Motor-Driver-ICs_PTC-Princeton-Tech-PT2476_C481903.html)
+
+Alternative for HT7533S:
+
+[GS7533-33TR3](https://www.lcsc.com/product-detail/Linear-Voltage-Regulators-LDO_Gainsil-GS7533-33TR3_C7427372.html)
