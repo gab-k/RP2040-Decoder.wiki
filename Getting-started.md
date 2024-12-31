@@ -47,10 +47,10 @@ cd RP2040-Decoder
 mkdir build
 cd build
 ``` 
-14. Run CMake and the mingw32-make to build
+14. Run CMake and mingw32-make to build
 ```sh
 cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug ..
-mingw32
+mingw32-make 
 ``` 
 15. Flash the decoders software using openocd
 ```sh
